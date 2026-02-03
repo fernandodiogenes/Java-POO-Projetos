@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Herança/Herança.iml" filepath="$PROJECT_DIR$/Herança/Herança.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/POO - Projetos.iml" filepath="$PROJECT_DIR$/.idea/POO - Projetos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProblemaDasPessoas/ProblemaDasPessoas.iml" filepath="$PROJECT_DIR$/ProblemaDasPessoas/ProblemaDasPessoas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoBanco/ProjetoBanco.iml" filepath="$PROJECT_DIR$/ProjetoBanco/ProjetoBanco.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoCalculoImposto/ProjetoCalculoImposto.iml" filepath="$PROJECT_DIR$/ProjetoCalculoImposto/ProjetoCalculoImposto.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoCliniGyn/ProjetoCliniGyn.iml" filepath="$PROJECT_DIR$/ProjetoCliniGyn/ProjetoCliniGyn.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoCorreios/ProjetoCorreios.iml" filepath="$PROJECT_DIR$/ProjetoCorreios/ProjetoCorreios.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoCalculoImposto/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial.iml" filepath="$PROJECT_DIR$/ProjetoCalculoImposto/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial2.iml" filepath="$PROJECT_DIR$/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial3.iml" filepath="$PROJECT_DIR$/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial/ProjetoFiguraGeometricaEspacial3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoGynAlimentos/ProjetoGynAlimentos.iml" filepath="$PROJECT_DIR$/ProjetoGynAlimentos/ProjetoGynAlimentos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoNNatural/ProjetoNNatural.iml" filepath="$PROJECT_DIR$/ProjetoNNatural/ProjetoNNatural.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjetoTeoriaDosConjuntos/ProjetoTeoriaDosConjuntos.iml" filepath="$PROJECT_DIR$/ProjetoTeoriaDosConjuntos/ProjetoTeoriaDosConjuntos.iml" />
+    </modules>
+  </component>
+</project>
